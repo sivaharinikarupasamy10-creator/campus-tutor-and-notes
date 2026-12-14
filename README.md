@@ -1,14 +1,56 @@
-# Welcome to your Lovable project
+# Campus Tutor And Notes
+
+Build a beautiful, modern college education web application named "StudyMate AI".
+
+Design a premium student dashboard with a soft lavender, white and pastel blue colour palette.
+
+Create the following pages:
+
+Home Dashboard
+
+AI Tutor
+
+My Notes
+
+Interactive Quiz
+
+Study Planner
+
+Student Profile
+
+Design requirements:
+
+Modern, clean and attractive UI.
+
+Mobile-friendly responsive layout.
+
+Sidebar navigation on desktop.
+
+Bottom navigation on mobile.
+
+Rounded cards and subtle animations.
+
+Beautiful icons and typography.
+
+Professional college student application design.
+
+Add sample content to demonstrate each feature.
+
+Make the navigation and main interactions functional. Do not pretend that AI, authentication or database features are connected until they are actually implemented.
+
+Start by building the complete frontend and show me the preview.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://campus-tutor-and-notes.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9a14d443-b98f-5da3-94a2-e7c658e8941e).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +62,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
