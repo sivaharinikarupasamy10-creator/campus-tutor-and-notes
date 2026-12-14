@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- App layout (sidebar desktop, bottom nav mobile) lives in src/components/AppShell.tsx, wrapped around <Outlet /> in __root — one shared shell for all pages.
+- Pastel tokens (lavender, sky, mint, peach, bg-hero, shadow-soft) live in src/styles.css — keep colors semantic.
+- AI, sign-in and saving are not connected; UI must say so rather than fake them.
